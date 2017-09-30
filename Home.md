@@ -1,0 +1,1 @@
+npm install wepy-cli -g
